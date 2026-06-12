@@ -2,7 +2,34 @@
 
 SmartCommute is a production-style Django and machine learning project for predicting ride fares and surge conditions before a user books a ride. It combines data science, model training, SQL persistence, REST APIs, and a polished dashboard into one portfolio-ready application.
 
-![SmartCommute dashboard preview](assets/smartcommute-dashboard-preview.svg)
+<table>
+<tr>
+<td width="72%" valign="top">
+
+## What SmartCommute Does
+
+- Predicts ride fare before booking.
+- Predicts traffic surge vs. normal conditions.
+- Persists predictions in SQLite for analytics.
+- Auto-loads saved ML artifacts from `ml/artifacts/`.
+- Renders a clean dashboard with charts and history.
+
+</td>
+<td width="28%" valign="top">
+
+## About
+
+- **Role:** Data Scientist / ML Engineer
+- **Domain:** Ride pricing and surge prediction
+- **Backend:** Django + DRF
+- **Database:** SQLite
+- **ML:** Scikit-Learn + Joblib
+
+</td>
+</tr>
+</table>
+
+![SmartCommute dashboard screenshot](assets/smartcommute-dashboard-preview.svg)
 
 ## Why This Project Stands Out
 
@@ -119,9 +146,7 @@ Example response:
 
 ## Project Preview
 
-The dashboard screenshot below highlights the UI, prediction form, metric cards, trend chart, and recent prediction history.
-
-If you already have a higher-resolution screenshot, replace the SVG in `assets/smartcommute-dashboard-preview.svg` with your own image and keep the same reference in this README.
+The screenshot below is the current showcase image used on GitHub. If you upload a higher-resolution screenshot later, replace the file in `assets/smartcommute-dashboard-preview.svg` and keep the same reference here.
 
 ## Project Structure
 
