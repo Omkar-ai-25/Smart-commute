@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SmartCommute AI Dashboard</title>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI, Arial, sans-serif;
+}
+
+body{
+    background:#f4f7fc;
+    padding:30px;
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+}
+
+.header{
+    text-align:center;
+    margin-bottom:25px;
+}
+
+.header h1{
+    color:#1e293b;
+}
+
+.header p{
+    color:#64748b;
+    margin-top:8px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    margin-bottom:25px;
+}
+
+.card{
+    background:white;
+    border-radius:18px;
+    padding:22px;
+    box-shadow:0 8px 20px rgba(0,0,0,.06);
+}
+
+.metric{
+    font-size:34px;
+    font-weight:bold;
+    margin-top:10px;
+}
+
+.blue{color:#2563eb;}
+.green{color:#16a34a;}
+.red{color:#dc2626;}
+
+.predict-card{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,.06);
+    margin-bottom:25px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:18px;
+}
+
+@media(max-width:768px){
+    .grid{
+        grid-template-columns:1fr;
+    }
+}
+
+.field label{
+    display:block;
+    margin-bottom:6px;
+    font-weight:600;
+}
+
+.field input,
+.field select{
+    width:100%;
+    padding:14px;
+    border:1px solid #dbe3ef;
+    border-radius:10px;
+}
+
+button{
+    width:100%;
+    margin-top:15px;
+    padding:15px;
+    border:none;
+    border-radius:12px;
+    background:#2563eb;
+    color:white;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#1d4ed8;
+}
+
+.result{
+    display:none;
+    margin-top:20px;
+    padding:20px;
+    background:#f8fafc;
+    border-radius:12px;
+}
+
+.result-price{
+    font-size:30px;
+    color:#16a34a;
+    font-weight:bold;
+}
+
+.chart-card{
+    background:white;
+    padding:25px;
+    border-radius:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,.06);
+    margin-bottom:25px;
+}
+
+.history-card{
+    background:white;
+    padding:25px;
+    border-radius:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,.06);
+}
+
+.history-wrapper{
+    max-height:350px;
+    overflow-y:auto;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th,td{
+    padding:12px;
+    text-align:left;
+}
+
+thead{
+    position:sticky;
+    top:0;
+    background:white;
+}
+
+.badge-surge{
+    color:white;
+    background:#dc2626;
+    padding:6px 10px;
+    border-radius:20px;
+}
+
+.badge-normal{
+    color:white;
+    background:#16a34a;
+    padding:6px 10px;
+    border-radius:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="header">
+    <h1>🚕 SmartCommute AI Dashboard</h1>
+    <p>Machine Learning Powered Ride Fare & Surge Prediction</p>
+</div>
+
+<div class="cards">
+
+    <div class="card">
+        <h3>Total Predictions</h3>
+        <div class="metric blue">
+            {{ total_predictions }}
+        </div>
+    </div>
+
+    <div class="card">
+        <h3>Average Fare</h3>
+        <div class="metric green">
+            ${{ average_price }}
+        </div>
+    </div>
+
+    <div class="card">
+        <h3>Surge Events</h3>
+        <div class="metric red">
+            {{ surge_count }}
+        </div>
+    </div>
+
+</div>
+
+<div class="predict-card">
+
+<h2 style="margin-bottom:20px;">Predict New Ride</h2>
+
+<div class="grid">
+
+<div class="field">
+<label>Distance (Miles)</label>
+<input id="distance" type="number" step="0.1">
+</div>
+
+<div class="field">
+<label>Hour (0-23)</label>
+<input id="hour" type="number">
+</div>
+
+<div class="field">
+<label>Temperature (°F)</label>
+<input id="temperature" type="number">
+</div>
+
+<div class="field">
+<label>Cab Type</label>
+<select id="cab_type">
+<option value="Lyft">Lyft</option>
+<option value="Uber">Uber</option>
+</select>
+</div>
+
+<div class="field">
+<label>Source</label>
+<select id="source">
+<option value="Back Bay">Back Bay</option>
+<option value="Beacon Hill">Beacon Hill</option>
+<option value="Boston University">Boston University</option>
+<option value="Fenway">Fenway</option>
+<option value="Financial District">Financial District</option>
+<option value="Haymarket Square">Haymarket Square</option>
+<option value="North End">North End</option>
+<option value="North Station">North Station</option>
+<option value="Northeastern University">Northeastern University</option>
+<option value="South Station">South Station</option>
+<option value="Theatre District">Theatre District</option>
+<option value="West End">West End</option>
+</select>
+</div>
+
+<div class="field">
+<label>Destination</label>
+<select id="destination">
+<option value="Back Bay">Back Bay</option>
+<option value="Beacon Hill">Beacon Hill</option>
+<option value="Boston University">Boston University</option>
+<option value="Fenway">Fenway</option>
+<option value="Financial District">Financial District</option>
+<option value="Haymarket Square">Haymarket Square</option>
+<option value="North End">North End</option>
+<option value="North Station">North Station</option>
+<option value="Northeastern University">Northeastern University</option>
+<option value="South Station">South Station</option>
+<option value="Theatre District">Theatre District</option>
+<option value="West End">West End</option>
+</select>
+</div>
+
+</div>
+
+<button onclick="predictRide()">
+Predict Ride
+</button>
+
+<div class="result" id="result">
+    <h3>Prediction Result</h3>
+    <div class="result-price" id="price"></div>
+    <div id="traffic"></div>
+</div>
+
+</div>
+
+<div class="chart-card">
+
+<h2 style="margin-bottom:20px;">
+Recent Price Trend
+</h2>
+
+<canvas id="priceChart"></canvas>
+
+</div>
+
+<div class="history-card">
+
+<h2 style="margin-bottom:20px;">
+Recent Predictions
+</h2>
+
+<div class="history-wrapper">
+
+<table>
+
+<thead>
+<tr>
+<th>Source</th>
+<th>Destination</th>
+<th>Price</th>
+<th>Status</th>
+<th>Action</th>
+</tr>
+</thead>
+
+<tbody>
+
+{% for item in recent_predictions %}
+
+<tr>
+<td>{{ item.source }}</td>
+<td>{{ item.destination }}</td>
+<td>${{ item.estimated_price }}</td>
+
+<td>
+{% if item.traffic_status == "Surge" %}
+<span class="badge-surge">Surge</span>
+{% else %}
+<span class="badge-normal">Normal</span>
+{% endif %}
+</td>
+
+<td>
+    <a href="/delete/{{ item.id }}/"
+       onclick="return confirm('Delete this prediction?')"
+       style="
+       color:white;
+       background:#dc2626;
+       padding:6px 12px;
+       border-radius:8px;
+       text-decoration:none;">
+       Delete
+    </a>
+</td>
+
+</tr>
+
+{% endfor %}
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+async function predictRide(){
+
+const payload = {
+distance: parseFloat(document.getElementById("distance").value),
+hour: parseInt(document.getElementById("hour").value),
+temperature: parseFloat(document.getElementById("temperature").value),
+source: document.getElementById("source").value,
+destination: document.getElementById("destination").value,
+cab_type: document.getElementById("cab_type").value
+};
+
+const response = await fetch('/api/predict/',{
+method:'POST',
+headers:{'Content-Type':'application/json'},
+body:JSON.stringify(payload)
+});
+
+const data = await response.json();
+
+document.getElementById("price").innerHTML =
+"$" + data.estimated_price;
+
+document.getElementById("traffic").innerHTML =
+"Traffic Status: <b>" + data.traffic_status + "</b>";
+
+document.getElementById("result").style.display="block";
+setTimeout(() => {
+    location.reload();
+}, 1500);
+}
+
+const labels = {{ chart_labels|safe }};
+const prices = {{ chart_prices|safe }};
+
+new Chart(
+document.getElementById('priceChart'),
+{
+type:'line',
+data:{
+labels:labels,
+datasets:[{
+label:'Ride Price ($)',
+data:prices
+}]
+}
+}
+);
+
+</script>
+
+</body>
+</html>
+```

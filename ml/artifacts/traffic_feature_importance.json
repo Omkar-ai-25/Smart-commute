@@ -1,0 +1,574 @@
+[
+  {
+    "feature":"categorical__cab_type_Lyft",
+    "importance":0.6780788387
+  },
+  {
+    "feature":"numeric__is_shared",
+    "importance":0.1542436083
+  },
+  {
+    "feature":"numeric__distance",
+    "importance":0.0327391384
+  },
+  {
+    "feature":"categorical__source_Haymarket Square",
+    "importance":0.0303081041
+  },
+  {
+    "feature":"categorical__source_North End",
+    "importance":0.0285235544
+  },
+  {
+    "feature":"categorical__source_North Station",
+    "importance":0.0123474427
+  },
+  {
+    "feature":"categorical__source_West End",
+    "importance":0.0083146266
+  },
+  {
+    "feature":"numeric__windGust",
+    "importance":0.00571266
+  },
+  {
+    "feature":"numeric__apparentTemperature",
+    "importance":0.0055494004
+  },
+  {
+    "feature":"numeric__visibility",
+    "importance":0.0052227513
+  },
+  {
+    "feature":"categorical__source_Financial District",
+    "importance":0.0043793095
+  },
+  {
+    "feature":"numeric__windSpeed",
+    "importance":0.0043657966
+  },
+  {
+    "feature":"numeric__day",
+    "importance":0.0041988312
+  },
+  {
+    "feature":"numeric__temperature",
+    "importance":0.0035636854
+  },
+  {
+    "feature":"numeric__moonPhase",
+    "importance":0.0032095143
+  },
+  {
+    "feature":"categorical__source_South Station",
+    "importance":0.0025279096
+  },
+  {
+    "feature":"numeric__cloudCover",
+    "importance":0.0022770275
+  },
+  {
+    "feature":"numeric__hour",
+    "importance":0.0022484197
+  },
+  {
+    "feature":"numeric__precipIntensity",
+    "importance":0.0016873637
+  },
+  {
+    "feature":"categorical__route_Financial District -> Boston University",
+    "importance":0.0016715129
+  },
+  {
+    "feature":"categorical__route_Beacon Hill -> Haymarket Square",
+    "importance":0.0014016225
+  },
+  {
+    "feature":"categorical__route_North Station -> Haymarket Square",
+    "importance":0.0013703903
+  },
+  {
+    "feature":"categorical__icon_partly-cloudy-day",
+    "importance":0.001110808
+  },
+  {
+    "feature":"numeric__humidity",
+    "importance":0.0010943162
+  },
+  {
+    "feature":"categorical__destination_Beacon Hill",
+    "importance":0.0008086891
+  },
+  {
+    "feature":"categorical__route_West End -> South Station",
+    "importance":0.0007776799
+  },
+  {
+    "feature":"categorical__icon_partly-cloudy-night",
+    "importance":0.0007291155
+  },
+  {
+    "feature":"categorical__name_Lux",
+    "importance":0.0006601439
+  },
+  {
+    "feature":"categorical__source_Beacon Hill",
+    "importance":0.0005496771
+  },
+  {
+    "feature":"categorical__name_Lyft",
+    "importance":0.0003280621
+  },
+  {
+    "feature":"categorical__destination_North Station",
+    "importance":1.064931177e-16
+  },
+  {
+    "feature":"categorical__name_Lux Black XL",
+    "importance":3.319466519e-17
+  },
+  {
+    "feature":"numeric__uvIndex",
+    "importance":0.0
+  },
+  {
+    "feature":"numeric__month",
+    "importance":0.0
+  },
+  {
+    "feature":"numeric__precipProbability",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__destination_Back Bay",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__source_Theatre District",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__source_Northeastern University",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__destination_Boston University",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__destination_South Station",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__destination_Northeastern University",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__destination_West End",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__destination_Theatre District",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__destination_Haymarket Square",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__destination_North End",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__destination_Financial District",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__destination_Fenway",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__name_Lux Black",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__name_Black SUV",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__name_Black",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__cab_type_Uber",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__name_UberPool",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__name_UberX",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__name_Lyft XL",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__name_Shared",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__short_summary_Clear",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__short_summary_Drizzle",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__short_summary_Foggy",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__short_summary_Light Rain",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__short_summary_Mostly Cloudy",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__short_summary_Overcast",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__name_UberXL",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__name_WAV",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__short_summary_Possible Drizzle",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__short_summary_Partly Cloudy",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__short_summary_Rain",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__icon_clear-day",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__icon_cloudy",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__icon_clear-night",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__icon_fog",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__icon_rain",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_Back Bay -> Boston University",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_Back Bay -> Fenway",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_Back Bay -> Haymarket Square",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_Back Bay -> North End",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__source_Boston University",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__source_Fenway",
+    "importance":0.0
+  },
+  {
+    "feature":"numeric__is_premium",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__source_Back Bay",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_Beacon Hill -> Fenway",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_Beacon Hill -> Boston University",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_Back Bay -> South Station",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_Back Bay -> Northeastern University",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_Boston University -> Back Bay",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_Boston University -> Beacon Hill",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_Beacon Hill -> Northeastern University",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_Beacon Hill -> North End",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_Boston University -> Theatre District",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_Boston University -> West End",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_Fenway -> Back Bay",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_Fenway -> Beacon Hill",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_Fenway -> Financial District",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_Fenway -> North Station",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_Boston University -> Financial District",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_Beacon Hill -> South Station",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_Fenway -> West End",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_Financial District -> Fenway",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_Financial District -> Haymarket Square",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_Financial District -> North End",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_Financial District -> Northeastern University",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_Financial District -> South Station",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_Haymarket Square -> Back Bay",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_Haymarket Square -> Beacon Hill",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_Haymarket Square -> Financial District",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_Haymarket Square -> North Station",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_Haymarket Square -> Theatre District",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_Haymarket Square -> West End",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_North End -> Back Bay",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_North End -> Beacon Hill",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_Fenway -> Theatre District",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_Boston University -> North Station",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_North End -> North Station",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_North End -> Financial District",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_North Station -> Boston University",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_North End -> Theatre District",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_North Station -> Fenway",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_North Station -> North End",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_North Station -> Northeastern University",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_North End -> West End",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_Northeastern University -> Back Bay",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_Northeastern University -> Beacon Hill",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_Northeastern University -> Financial District",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_Northeastern University -> North Station",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_Northeastern University -> Theatre District",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_Northeastern University -> West End",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_South Station -> Back Bay",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_North Station -> South Station",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_South Station -> Beacon Hill",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_South Station -> Financial District",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_South Station -> Theatre District",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_South Station -> North Station",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_Theatre District -> Boston University",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_Theatre District -> Fenway",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_Theatre District -> Haymarket Square",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_South Station -> West End",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_Theatre District -> North End",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_Theatre District -> Northeastern University",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_West End -> Boston University",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_Theatre District -> South Station",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_West End -> Fenway",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_West End -> Haymarket Square",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_West End -> North End",
+    "importance":0.0
+  },
+  {
+    "feature":"categorical__route_West End -> Northeastern University",
+    "importance":0.0
+  }
+]

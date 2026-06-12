@@ -1,0 +1,144 @@
+feature,importance
+categorical__cab_type_Lyft,0.6780788386894512
+numeric__is_shared,0.15424360829169748
+numeric__distance,0.032739138357701585
+categorical__source_Haymarket Square,0.03030810413012162
+categorical__source_North End,0.028523554411446037
+categorical__source_North Station,0.012347442748299782
+categorical__source_West End,0.008314626634606059
+numeric__windGust,0.005712660008919901
+numeric__apparentTemperature,0.005549400350809867
+numeric__visibility,0.005222751295611537
+categorical__source_Financial District,0.004379309532848835
+numeric__windSpeed,0.004365796630072241
+numeric__day,0.004198831227490521
+numeric__temperature,0.003563685420239743
+numeric__moonPhase,0.0032095143105683246
+categorical__source_South Station,0.0025279096301292817
+numeric__cloudCover,0.002277027460657185
+numeric__hour,0.0022484196879870213
+numeric__precipIntensity,0.001687363729754839
+categorical__route_Financial District -> Boston University,0.0016715129341041172
+categorical__route_Beacon Hill -> Haymarket Square,0.0014016224950256023
+categorical__route_North Station -> Haymarket Square,0.0013703903012281552
+categorical__icon_partly-cloudy-day,0.0011108079572427075
+numeric__humidity,0.0010943161571694484
+categorical__destination_Beacon Hill,0.0008086891203853137
+categorical__route_West End -> South Station,0.0007776799042648265
+categorical__icon_partly-cloudy-night,0.0007291154815716619
+categorical__name_Lux,0.0006601439287787789
+categorical__source_Beacon Hill,0.0005496771058922171
+categorical__name_Lyft,0.00032806206592402655
+categorical__destination_North Station,1.0649311773516183e-16
+categorical__name_Lux Black XL,3.3194665187473677e-17
+numeric__uvIndex,0.0
+numeric__month,0.0
+numeric__precipProbability,0.0
+categorical__destination_Back Bay,0.0
+categorical__source_Theatre District,0.0
+categorical__source_Northeastern University,0.0
+categorical__destination_Boston University,0.0
+categorical__destination_South Station,0.0
+categorical__destination_Northeastern University,0.0
+categorical__destination_West End,0.0
+categorical__destination_Theatre District,0.0
+categorical__destination_Haymarket Square,0.0
+categorical__destination_North End,0.0
+categorical__destination_Financial District,0.0
+categorical__destination_Fenway,0.0
+categorical__name_Lux Black,0.0
+categorical__name_Black SUV,0.0
+categorical__name_Black,0.0
+categorical__cab_type_Uber,0.0
+categorical__name_UberPool,0.0
+categorical__name_UberX,0.0
+categorical__name_Lyft XL,0.0
+categorical__name_Shared,0.0
+categorical__short_summary_Clear,0.0
+categorical__short_summary_Drizzle,0.0
+categorical__short_summary_Foggy,0.0
+categorical__short_summary_Light Rain,0.0
+categorical__short_summary_Mostly Cloudy,0.0
+categorical__short_summary_Overcast,0.0
+categorical__name_UberXL,0.0
+categorical__name_WAV,0.0
+categorical__short_summary_Possible Drizzle,0.0
+categorical__short_summary_Partly Cloudy,0.0
+categorical__short_summary_Rain,0.0
+categorical__icon_clear-day,0.0
+categorical__icon_cloudy,0.0
+categorical__icon_clear-night,0.0
+categorical__icon_fog,0.0
+categorical__icon_rain,0.0
+categorical__route_Back Bay -> Boston University,0.0
+categorical__route_Back Bay -> Fenway,0.0
+categorical__route_Back Bay -> Haymarket Square,0.0
+categorical__route_Back Bay -> North End,0.0
+categorical__source_Boston University,0.0
+categorical__source_Fenway,0.0
+numeric__is_premium,0.0
+categorical__source_Back Bay,0.0
+categorical__route_Beacon Hill -> Fenway,0.0
+categorical__route_Beacon Hill -> Boston University,0.0
+categorical__route_Back Bay -> South Station,0.0
+categorical__route_Back Bay -> Northeastern University,0.0
+categorical__route_Boston University -> Back Bay,0.0
+categorical__route_Boston University -> Beacon Hill,0.0
+categorical__route_Beacon Hill -> Northeastern University,0.0
+categorical__route_Beacon Hill -> North End,0.0
+categorical__route_Boston University -> Theatre District,0.0
+categorical__route_Boston University -> West End,0.0
+categorical__route_Fenway -> Back Bay,0.0
+categorical__route_Fenway -> Beacon Hill,0.0
+categorical__route_Fenway -> Financial District,0.0
+categorical__route_Fenway -> North Station,0.0
+categorical__route_Boston University -> Financial District,0.0
+categorical__route_Beacon Hill -> South Station,0.0
+categorical__route_Fenway -> West End,0.0
+categorical__route_Financial District -> Fenway,0.0
+categorical__route_Financial District -> Haymarket Square,0.0
+categorical__route_Financial District -> North End,0.0
+categorical__route_Financial District -> Northeastern University,0.0
+categorical__route_Financial District -> South Station,0.0
+categorical__route_Haymarket Square -> Back Bay,0.0
+categorical__route_Haymarket Square -> Beacon Hill,0.0
+categorical__route_Haymarket Square -> Financial District,0.0
+categorical__route_Haymarket Square -> North Station,0.0
+categorical__route_Haymarket Square -> Theatre District,0.0
+categorical__route_Haymarket Square -> West End,0.0
+categorical__route_North End -> Back Bay,0.0
+categorical__route_North End -> Beacon Hill,0.0
+categorical__route_Fenway -> Theatre District,0.0
+categorical__route_Boston University -> North Station,0.0
+categorical__route_North End -> North Station,0.0
+categorical__route_North End -> Financial District,0.0
+categorical__route_North Station -> Boston University,0.0
+categorical__route_North End -> Theatre District,0.0
+categorical__route_North Station -> Fenway,0.0
+categorical__route_North Station -> North End,0.0
+categorical__route_North Station -> Northeastern University,0.0
+categorical__route_North End -> West End,0.0
+categorical__route_Northeastern University -> Back Bay,0.0
+categorical__route_Northeastern University -> Beacon Hill,0.0
+categorical__route_Northeastern University -> Financial District,0.0
+categorical__route_Northeastern University -> North Station,0.0
+categorical__route_Northeastern University -> Theatre District,0.0
+categorical__route_Northeastern University -> West End,0.0
+categorical__route_South Station -> Back Bay,0.0
+categorical__route_North Station -> South Station,0.0
+categorical__route_South Station -> Beacon Hill,0.0
+categorical__route_South Station -> Financial District,0.0
+categorical__route_South Station -> Theatre District,0.0
+categorical__route_South Station -> North Station,0.0
+categorical__route_Theatre District -> Boston University,0.0
+categorical__route_Theatre District -> Fenway,0.0
+categorical__route_Theatre District -> Haymarket Square,0.0
+categorical__route_South Station -> West End,0.0
+categorical__route_Theatre District -> North End,0.0
+categorical__route_Theatre District -> Northeastern University,0.0
+categorical__route_West End -> Boston University,0.0
+categorical__route_Theatre District -> South Station,0.0
+categorical__route_West End -> Fenway,0.0
+categorical__route_West End -> Haymarket Square,0.0
+categorical__route_West End -> North End,0.0
+categorical__route_West End -> Northeastern University,0.0
