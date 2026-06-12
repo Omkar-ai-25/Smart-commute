@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" role="img" aria-labelledby="title desc">
+  <title id="title">SmartCommute dashboard preview</title>
+  <desc id="desc">A stylized preview image of the SmartCommute ride fare and surge prediction dashboard.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f3f7ff"/>
+      <stop offset="100%" stop-color="#e8eefb"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#fafdff"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="10" stdDeviation="16" flood-color="#1f3b8f" flood-opacity="0.10"/>
+    </filter>
+    <style>
+      .title { font: 700 42px/1.2 'Segoe UI', Arial, sans-serif; fill: #17324d; }
+      .subtitle { font: 500 18px/1.2 'Segoe UI', Arial, sans-serif; fill: #667892; }
+      .card-title { font: 700 18px/1.2 'Segoe UI', Arial, sans-serif; fill: #12223a; }
+      .metric { font: 800 44px/1.0 'Segoe UI', Arial, sans-serif; }
+      .label { font: 600 14px/1.2 'Segoe UI', Arial, sans-serif; fill: #50627b; }
+      .small { font: 500 12px/1.2 'Segoe UI', Arial, sans-serif; fill: #7b8da8; }
+    </style>
+  </defs>
+
+  <rect width="1400" height="900" rx="36" fill="url(#bg)"/>
+  <circle cx="1180" cy="120" r="110" fill="#cfe0ff" opacity="0.55"/>
+  <circle cx="160" cy="150" r="90" fill="#d7e7ff" opacity="0.35"/>
+
+  <text x="700" y="82" text-anchor="middle" class="title">SmartCommute AI Dashboard</text>
+  <text x="700" y="114" text-anchor="middle" class="subtitle">Machine learning powered ride fare and surge prediction</text>
+
+  <g filter="url(#shadow)">
+    <rect x="110" y="150" width="350" height="145" rx="24" fill="url(#panel)"/>
+    <rect x="525" y="150" width="350" height="145" rx="24" fill="url(#panel)"/>
+    <rect x="940" y="150" width="350" height="145" rx="24" fill="url(#panel)"/>
+  </g>
+
+  <text x="145" y="194" class="card-title">Total Predictions</text>
+  <text x="145" y="250" class="metric" fill="#285df2">128</text>
+
+  <text x="560" y="194" class="card-title">Average Fare</text>
+  <text x="560" y="250" class="metric" fill="#17944a">$10.91</text>
+
+  <text x="975" y="194" class="card-title">Surge Events</text>
+  <text x="975" y="250" class="metric" fill="#db2a2a">24</text>
+
+  <g filter="url(#shadow)">
+    <rect x="110" y="325" width="1230" height="225" rx="26" fill="url(#panel)"/>
+  </g>
+  <text x="145" y="372" class="card-title">Predict New Ride</text>
+  <rect x="145" y="395" width="520" height="34" rx="10" fill="#f2f6fc" stroke="#d9e3f2"/>
+  <rect x="705" y="395" width="520" height="34" rx="10" fill="#f2f6fc" stroke="#d9e3f2"/>
+  <rect x="145" y="445" width="520" height="34" rx="10" fill="#f2f6fc" stroke="#d9e3f2"/>
+  <rect x="705" y="445" width="520" height="34" rx="10" fill="#f2f6fc" stroke="#d9e3f2"/>
+  <rect x="145" y="495" width="1080" height="38" rx="11" fill="#2f6df3"/>
+  <text x="685" y="520" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff">Predict Ride</text>
+  <text x="160" y="418" class="label">Distance (Miles)</text>
+  <text x="720" y="418" class="label">Hour (0-23)</text>
+  <text x="160" y="468" class="label">Temperature (F)</text>
+  <text x="720" y="468" class="label">Cab Type</text>
+
+  <g filter="url(#shadow)">
+    <rect x="110" y="580" width="1230" height="240" rx="26" fill="url(#panel)"/>
+  </g>
+  <text x="145" y="628" class="card-title">Recent Price Trend</text>
+  <polyline points="165,780 380,650 590,710 820,760 1085,685" fill="none" stroke="#53a3ff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#ffffff" stroke="#53a3ff" stroke-width="4">
+    <circle cx="165" cy="780" r="8"/>
+    <circle cx="380" cy="650" r="8"/>
+    <circle cx="590" cy="710" r="8"/>
+    <circle cx="820" cy="760" r="8"/>
+    <circle cx="1085" cy="685" r="8"/>
+  </g>
+
+  <rect x="1120" y="615" width="175" height="20" rx="10" fill="#e7f0ff"/>
+  <text x="1208" y="630" text-anchor="middle" class="small">Ride Price ($)</text>
+
+  <text x="145" y="856" class="card-title">Recent Predictions</text>
+  <text x="145" y="884" class="small">Back Bay</text>
+  <text x="350" y="884" class="small">Financial District</text>
+  <text x="655" y="884" class="small">$11.39</text>
+  <rect x="805" y="868" width="86" height="28" rx="14" fill="#2bbf6f"/>
+  <text x="848" y="886" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff">Normal</text>
+  <rect x="1110" y="868" width="80" height="28" rx="14" fill="#e33a3a"/>
+  <text x="1150" y="886" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff">Delete</text>
+</svg>
